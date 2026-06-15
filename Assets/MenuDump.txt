@@ -1,0 +1,49 @@
+Obj: Settings Button | Active: True | Pos: (1107.50, 360.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: CanvasRenderer
+  - Comp: Image
+  - Comp: Button
+    IMG: sprite=null color=RGBA(1.000, 1.000, 1.000, 1.000)
+Obj: Text | Active: True | Pos: (1107.50, 360.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: CanvasRenderer
+  - Comp: TextMeshProUGUI
+Obj: EventSystem | Active: True | Pos: (0.00, 0.00, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: Transform
+  - Comp: EventSystem
+  - Comp: StandaloneInputModule
+Obj: Text | Active: True | Pos: (1107.50, 460.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: CanvasRenderer
+  - Comp: TextMeshProUGUI
+Obj: Main Camera | Active: True | Pos: (0.00, 0.00, -10.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: Transform
+  - Comp: Camera
+Obj: MainMenuManager | Active: True | Pos: (0.00, 0.00, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: Transform
+  - Comp: MLGMainMenu
+Obj: Play Button | Active: True | Pos: (1107.50, 460.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: CanvasRenderer
+  - Comp: Image
+  - Comp: Button
+    IMG: sprite=null color=RGBA(1.000, 1.000, 1.000, 1.000)
+Obj: Quit Button | Active: True | Pos: (1107.50, 260.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: CanvasRenderer
+  - Comp: Image
+  - Comp: Button
+    IMG: sprite=null color=RGBA(1.000, 1.000, 1.000, 1.000)
+Obj: Canvas | Active: True | Pos: (1107.50, 410.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: Canvas
+  - Comp: CanvasScaler
+  - Comp: GraphicRaycaster
+Obj: Title | Active: True | Pos: (1107.50, 610.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: CanvasRenderer
+  - Comp: TextMeshProUGUI
+Obj: Text | Active: True | Pos: (1107.50, 260.50, 0.00) | Scale: (1.00, 1.00, 1.00)
+  - Comp: RectTransform
+  - Comp: CanvasRenderer
+  - Comp: TextMeshProUGUI

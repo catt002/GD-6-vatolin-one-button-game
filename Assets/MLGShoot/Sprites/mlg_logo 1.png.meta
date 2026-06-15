@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: e2f3c176f6747e641b68a778812a6173
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7716704691319439472
+    second: mlg_logo 1_0
+  - first:
+      213: -6045790754512754541
+    second: mlg_logo 1_1
+  - first:
+      213: 996993925447217374
+    second: mlg_logo 1_2
+  - first:
+      213: -5736915719239956079
+    second: mlg_logo 1_3
+  - first:
+      213: -3013219629193345387
+    second: mlg_logo 1_4
+  - first:
+      213: 6121991960189650616
+    second: mlg_logo 1_5
+  - first:
+      213: -2274686538931629734
+    second: mlg_logo 1_6
+  - first:
+      213: 7608468597470213378
+    second: mlg_logo 1_7
+  - first:
+      213: 5549468844758831793
+    second: mlg_logo 1_8
+  - first:
+      213: 4175310668394956436
+    second: mlg_logo 1_9
+  - first:
+      213: -7572384090376235192
+    second: mlg_logo 1_10
+  - first:
+      213: -7720565483665647207
+    second: mlg_logo 1_11
+  - first:
+      213: 6547208395806489449
+    second: mlg_logo 1_12
+  - first:
+      213: -2888908624493787320
+    second: mlg_logo 1_13
+  - first:
+      213: 2623499027098970878
+    second: mlg_logo 1_14
+  - first:
+      213: 6199257349713446812
+    second: mlg_logo 1_15
+  - first:
+      213: -7968717847968050399
+    second: mlg_logo 1_16
+  - first:
+      213: 8822622151635684859
+    second: mlg_logo 1_17
+  - first:
+      213: -4260875922873718282
+    second: mlg_logo 1_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: mlg_logo 1_0
+      rect:
+        serializedVersion: 2
+        x: 83
+        y: 352
+        width: 1458
+        height: 490
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0708faa280e371b60800000000000000
+      internalID: 7716704691319439472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_1
+      rect:
+        serializedVersion: 2
+        x: 1548
+        y: 773
+        width: 65
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3982dea3759091ca0800000000000000
+      internalID: -6045790754512754541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_2
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 280
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed0f08161b806dd00800000000000000
+      internalID: 996993925447217374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_3
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 280
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19909508c816260b0800000000000000
+      internalID: -5736915719239956079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_4
+      rect:
+        serializedVersion: 2
+        x: 334
+        y: 280
+        width: 50
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59642b346b4ee26d0800000000000000
+      internalID: -3013219629193345387
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_5
+      rect:
+        serializedVersion: 2
+        x: 398
+        y: 280
+        width: 65
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6c6e8804fa5f450800000000000000
+      internalID: 6121991960189650616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_6
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 280
+        width: 63
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a511e9705a0be60e0800000000000000
+      internalID: -2274686538931629734
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_7
+      rect:
+        serializedVersion: 2
+        x: 585
+        y: 280
+        width: 53
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2053de4c0e5b69960800000000000000
+      internalID: 7608468597470213378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_8
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 280
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b292ff038ca30d40800000000000000
+      internalID: 5549468844758831793
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_9
+      rect:
+        serializedVersion: 2
+        x: 707
+        y: 280
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49684906eeea1f930800000000000000
+      internalID: 4175310668394956436
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_10
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 280
+        width: 63
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8471e4e3acc79e690800000000000000
+      internalID: -7572384090376235192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_11
+      rect:
+        serializedVersion: 2
+        x: 864
+        y: 280
+        width: 60
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99997f0199a0bd490800000000000000
+      internalID: -7720565483665647207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_12
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 280
+        width: 55
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 96b308ee85b5cda50800000000000000
+      internalID: 6547208395806489449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_13
+      rect:
+        serializedVersion: 2
+        x: 1042
+        y: 280
+        width: 63
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8474c7089e888e7d0800000000000000
+      internalID: -2888908624493787320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_14
+      rect:
+        serializedVersion: 2
+        x: 1113
+        y: 280
+        width: 71
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efa21da177a886420800000000000000
+      internalID: 2623499027098970878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_15
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 280
+        width: 69
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9746e8e6bf280650800000000000000
+      internalID: 6199257349713446812
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_16
+      rect:
+        serializedVersion: 2
+        x: 1277
+        y: 280
+        width: 15
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1239c8c565d696190800000000000000
+      internalID: -7968717847968050399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_17
+      rect:
+        serializedVersion: 2
+        x: 1310
+        y: 280
+        width: 62
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfdccb74a10407a70800000000000000
+      internalID: 8822622151635684859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: mlg_logo 1_18
+      rect:
+        serializedVersion: 2
+        x: 1389
+        y: 280
+        width: 63
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f9e8195ce35ed4c0800000000000000
+      internalID: -4260875922873718282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      mlg_logo 1_0: 7716704691319439472
+      mlg_logo 1_1: -6045790754512754541
+      mlg_logo 1_10: -7572384090376235192
+      mlg_logo 1_11: -7720565483665647207
+      mlg_logo 1_12: 6547208395806489449
+      mlg_logo 1_13: -2888908624493787320
+      mlg_logo 1_14: 2623499027098970878
+      mlg_logo 1_15: 6199257349713446812
+      mlg_logo 1_16: -7968717847968050399
+      mlg_logo 1_17: 8822622151635684859
+      mlg_logo 1_18: -4260875922873718282
+      mlg_logo 1_2: 996993925447217374
+      mlg_logo 1_3: -5736915719239956079
+      mlg_logo 1_4: -3013219629193345387
+      mlg_logo 1_5: 6121991960189650616
+      mlg_logo 1_6: -2274686538931629734
+      mlg_logo 1_7: 7608468597470213378
+      mlg_logo 1_8: 5549468844758831793
+      mlg_logo 1_9: 4175310668394956436
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
